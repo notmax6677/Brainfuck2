@@ -55,7 +55,7 @@ Once you've built it, simply Brainfuck(2) your script:
 
 `example.bf2` is a good template for your own Brainfuck2 project. If you get lost, `./bf2 help` is now surprisingly helpful.
 
-Can't be bothered to write binary? [Brainfuck2-encrypt](https://github.com/notmax6677/Brainfuck2-encrypt) turns normal text into Brainfuck2 code for you.
+Can't be bothered to write binary? [Brainfuck2-encoder](https://github.com/notmax6677/Brainfuck2-encoder) turns normal text into Brainfuck2 code for you.
 
 Anyway, enjoy your new Brainfuckery :)
 
