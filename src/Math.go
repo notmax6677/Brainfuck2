@@ -2,6 +2,7 @@ package src
 
 import (
 	"fmt"
+	"os"
 	"strconv"
 	"strings"
 )
@@ -14,23 +15,23 @@ func add(command string) {
 		twoNumbers := strings.Split(command, syntax["number_splitter"])
 
 		// try to convert the first number from string to int
-		num1, err1 := strconv.ParseFloat(twoNumbers[0], 32)
+		num1, err1 := strconv.Atoi(twoNumbers[0])
 
 		// try to convert the second number from string to int
-		num2, err2 := strconv.ParseFloat(twoNumbers[1], 32)
+		num2, err2 := strconv.Atoi(twoNumbers[1])
 
 		// if error 1 isn't nil
 		if err1 != nil {
-			fmt.Print("\nYou fucking idiot.\n\n") // call the user a fucking idiot
+			fmt.Print("\nSums only work with whole numbers.\n\n")
 
-			panic(err1) // panic the message
+			os.Exit(1)
 		}
 
 		// if error 2 isn't nil
 		if err2 != nil {
-			fmt.Print("\nYou fucking idiot.\n\n") // call the user a fucking idiot
+			fmt.Print("\nSums only work with whole numbers.\n\n")
 
-			panic(err2) // panic the message
+			os.Exit(1)
 		}
 
 		// print the two values added, while also turning them into integers
@@ -49,23 +50,22 @@ func subtract(command string) {
 		twoNumbers := strings.Split(command, syntax["number_splitter"])
 
 		// try to convert the first number from string to int
-		num1, err1 := strconv.ParseFloat(twoNumbers[0], 32)
+		num1, err1 := strconv.Atoi(twoNumbers[0])
 
 		// try to convert the second number from string to int
-		num2, err2 := strconv.ParseFloat(twoNumbers[1], 32)
+		num2, err2 := strconv.Atoi(twoNumbers[1])
 
 		// if error 1 isn't nil
 		if err1 != nil {
-			fmt.Print("\nYou fucking idiot.\n\n") // call the user a fucking idiot
+			fmt.Print("\nSums only work with whole numbers.\n\n")
 
-			panic(err1) // panic the message
+			os.Exit(1)
 		}
 
 		// if error 2 isn't nil
 		if err2 != nil {
-			fmt.Print("\nYou fucking idiot.\n\n") // call the user a fucking idiot
-
-			panic(err2) // panic the message
+			fmt.Print("\nSums only work with whole numbers.\n\n")
+			os.Exit(1)
 		}
 
 		// print the two values subtracted, while also turning them into integers

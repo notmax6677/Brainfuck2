@@ -8,6 +8,12 @@ import (
 
 // try to run the given binary form of a character, and output it as a string
 func runCharacter(character string) {
+	// if there's nothing after the !
+	if len(character) == 0 {
+		fmt.Println(errors["wrong_binary_input"])
+		return
+	}
+
 	// if the character is a space character
 	if character == syntax["space_character"] {
 		fmt.Print(" ") // print a space

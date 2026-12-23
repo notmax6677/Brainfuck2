@@ -2,19 +2,20 @@ package src
 
 import (
 	"fmt"
+	"os"
 	"strconv"
 )
 
 // tries to run the given string as an integer, which will be outputted as binary code
 func runInteger(integer string) {
 	// try to convert the integer to a string
-	number, err := strconv.ParseFloat(integer, 32)
+	number, err := strconv.Atoi(integer)
 
 	// if error is anything other than nil
 	if err != nil {
-		fmt.Print("\nYou fucking idiot.\n\n") // tell the user they're a fucking idiot
+		fmt.Print("\nThat isn't a whole number.\n\n")
 
-		panic(err) // panic the error
+		os.Exit(1)
 	}
 
 	// turn the number into an integer

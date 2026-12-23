@@ -4,7 +4,11 @@ import "fmt"
 
 // help message (not that helpful)
 func Help() {
-	fmt.Println("fuck you bitch")
+	fmt.Println("Usage: bf2 script.bf2")
 	fmt.Println("")
-	fmt.Println("Learn more on my repo")
+	fmt.Println("!01001000;   print a character (add l for lowercase)")
+	fmt.Println("!-;          print a space")
+	fmt.Println("\"100;        print a number in binary")
+	fmt.Println("+10%5;       add")
+	fmt.Println("-10%8;       subtract")
 }
